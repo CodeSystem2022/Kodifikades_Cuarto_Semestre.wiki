@@ -51,10 +51,9 @@ El repositorio está ordenado según el lenguaje de programación. Hemos estruct
 
 ## <img width="40" height="40" src="https://img.icons8.com/external-flaticons-lineal-color-flat-icons/40/external-scrum-ux-and-ui-icons-flaticons-lineal-color-flat-icons.png" alt="external-scrum-ux-and-ui-icons-flaticons-lineal-color-flat-icons"/> Scrum Master
 
-El Scrum Master es un integrante del grupo, luego va rotando cada semana para que todos los integrantes puedan participar de este rol. En nuestro caso, hemos puesto las rotaciones del Scrum Master en el archivo README del repositorio junto con la semana correspondiente.
+El Scrum Master es un integrante del grupo, luego va rotando cada semana para que todos los integrantes puedan participar de este rol. En nuestro caso, hemos puesto las rotaciones del Scrum Master en el archivo README del repositorio junto con la semana correspondinte. 
 
-
-  <table align="center">
+<table align="center">
 	<tr>
 		<th>Número de Semana 🗓️ </th>
 		<th>Scrum Master 💻</th>
@@ -120,7 +119,6 @@ El Scrum Master es un integrante del grupo, luego va rotando cada semana para qu
 		<td>👨‍💻<em>  Nicolás Ortiz </em></td>
                 <th>   </th>   
 	</tr>
-   
 </table>
 
 ## <img width="40" height="40" src="https://img.icons8.com/external-flaticons-flat-flat-icons/40/external-scrum-agile-flaticons-flat-flat-icons-7.png" alt="external-scrum-agile-flaticons-flat-flat-icons-7"/> Metodología de trabajo
@@ -140,22 +138,3 @@ En dicho dashboard tenemos los estados:
 ## <img width="40" height="40" src="https://img.icons8.com/office/40/merge-git.png" alt="merge-git"/> Ramas
 
 - Tenemos la rama principal llamada **main**
-
-
-
-
-# ` Java`
-![developpement_java_maroc](https://github.com/CodeSystem2022/Kodifikades_Tercer_Semestre/assets/81488933/3bdeb47f-3d67-4de9-bbc2-7e97b24732aa)
-> [Click aquí para entrar a Java](https://github.com/CodeSystem2022/Kodifikades_Tercer_Semestre/tree/main/Java)
-
-***
-# ` JavaScript`
-![200w](https://github.com/CodeSystem2022/Kodifikades_Tercer_Semestre/assets/81488933/d853a90c-62b5-4b8e-bba5-33779e416790)
-
-> [Click aquí para entrar a JavaScript](https://github.com/CodeSystem2022/Kodifikades_Tercer_Semestre/tree/main/JavaScript)
-
-***
-
-# ` Python`
-![d385ad6c129f74f7da9dcc2d2f283005_w200](https://github.com/CodeSystem2022/Kodifikades_Tercer_Semestre/assets/81488933/e649440d-02ca-4c52-8c72-6aab8d6ba096)
-> [Click aquí para entrar a Python](https://github.com/CodeSystem2022/Kodifikades_Tercer_Semestre/tree/main/Python)
