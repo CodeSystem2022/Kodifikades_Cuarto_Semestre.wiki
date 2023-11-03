@@ -136,8 +136,8 @@ Al entrar, se encontrará con un dashboard donde aparecen los diferentes estados
 
 ## <img width="40" height="40" src="https://img.icons8.com/office/40/merge-git.png" alt="merge-git"/> Ramas
 
-- Tenemos la rama principal llamada **main**
+- Tenemos la rama principal llamada **main**.
 - Cada integrante del equipo utiliza sus propias ramas.
 - La rama personal se compone del nombre del participante + número de semana actual.
-- Cuando la semana finaliza, cada integrante realiza una **pull request** a la rama principal **main**
+- Cuando la semana finaliza, cada integrante realiza una **pull request** a la rama principal **main**.
 - Al finalizar se realiza un **merge** de todas las ramas.
