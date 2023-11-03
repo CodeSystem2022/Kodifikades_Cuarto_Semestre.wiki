@@ -32,9 +32,9 @@
 
 ## <img width="40" height="40" src="https://img.icons8.com/fluency/40/book.png" alt="book"/> Clases
 
-El repositorio está ordenado según el lenguaje de programación.  
-  
-Hemos estructurado las materias en tres carpetas: **Python / JavaScript** para la asignatura de Laboratorio IV y **Java / Node** para Metodologia de Sistemas.
+El repositorio está ordenado según el lenguaje de programación. Hemos estructurado las materias en cuatro carpetas: 
+* **Python y JavaScript** para la asignatura de _Laboratorio IV._
+* **Java y Node** para _Metodologia de Sistemas._
 
 
        ┃━ ━📂 Python
@@ -45,14 +45,87 @@ Hemos estructurado las materias en tres carpetas: **Python / JavaScript** para l
        
        ┃━ ━📂 Node
 
+<div align="center">
 </img><img src="https://media0.giphy.com/media/KAq5w47R9rmTuvWOWa/giphy.gif" alt="Spring" width="100" height="100"></img><img src="https://github.com/CodeSystem2022/Kodifikades_Tercer_Semestre/assets/81488933/d853a90c-62b5-4b8e-bba5-33779e416790" alt="Spring" width="100" height="100"></img><img src="https://d2gbo5uoddvg5.cloudfront.net/images/modules/technologies/dev/developpement_java_maroc.gif" alt="Spring" width="150" height="100"></img><img src="https://media2.giphy.com/media/kdFc8fubgS31b8DsVu/giphy.gif?cid=6c09b952nsimftv927c7wp77l1nf12ldkvarhx4dme3op7ou&ep=v1_internal_gif_by_id&rid=giphy.gif&ct=s" alt="Spring" width="100" height="100">
+</div>
 
-## <img width="40" height="40" src="https://img.icons8.com/external-flaticons-lineal-color-flat-icons/40/external-scrum-ux-and-ui-icons-flaticons-lineal-color-flat-icons.png" alt="external-scrum-ux-and-ui-icons-flaticons-lineal-color-flat-icons"/> Scrum
+## <img width="40" height="40" src="https://img.icons8.com/external-flaticons-lineal-color-flat-icons/40/external-scrum-ux-and-ui-icons-flaticons-lineal-color-flat-icons.png" alt="external-scrum-ux-and-ui-icons-flaticons-lineal-color-flat-icons"/> Scrum Master
+
+El Scrum Master es un integrante del grupo, luego va rotando cada semana para que todos los integrantes puedan participar de este rol. En nuestro caso, hemos puesto las rotaciones del Scrum Master en el archivo README del repositorio junto con la semana correspondiente.
 
 
-## <img width="40" height="40" src="https://img.icons8.com/external-flaticons-flat-flat-icons/40/external-scrum-agile-flaticons-flat-flat-icons-6.png" alt="external-scrum-agile-flaticons-flat-flat-icons-6"/> Metodología de trabajo
+  <table align="center">
+	<tr>
+		<th>Número de Semana 🗓️ </th>
+		<th>Scrum Master 💻</th>
+    <th>Estado 🚀 </th>
+  </tr>
+   	<tr>
+		<td align="center">✏️ Semana 1</td>
+		<td>👨‍💻<em>  Miguel A. Bru Melis </em></td>
+		<th> 🟢 </th>
+   	</tr>
+	<tr>
+		<td align="center">✏️ Semana 2</td>
+		<td>👨‍💻<em>  Eduardo Bru </em></td>
+                <th> 🟢 </th>
+	</tr>
+	<tr>
+		<td align="center" >✏️ Semana 3</td>
+		<td>👨‍💻<em>  Lucas Ruiz </em></td>
+                <th> 🟢 </th>
+	</tr>
+        <tr>
+		<td align="center">✏️ Semana 4</td>
+		<td>👨‍💻<em>  Nicolás Ortiz </em></td>
+                <th> 🟢 </th>   
+	</tr>
+<tr>
+		<td align="center">✏️ Semana 5</td>
+		<<td>👨‍💻<em>  Miguel A. Bru Melis </em></td>
+		<th> 🟢 </th>
+   	</tr>
+	<tr>
+		<td align="center">✏️ Semana 6</td>
+		<td>👨‍💻<em>  Eduardo Bru </em></td>
+                <th> 🟢 </th>
+	</tr>
+	<tr>
+		<td align="center" >✏️ Semana 7</td>
+		<td>👨‍💻<em>  Lucas Ruiz </em></td>
+                <th> 🟢 </th>
+	</tr>
+        <tr>
+		<td align="center">✏️ Semana 8</td>
+		<td>👨‍💻<em>  Nicolás Ortiz </em></td>
+                <th> 🟢 </th>   
+	</tr>
+<tr>
+		<td align="center">✏️ Semana 9</td>
+		<<td>👨‍💻<em>  Miguel A. Bru Melis </em></td>
+		<th> 🟢 </th>
+   	</tr>
+	<tr>
+		<td align="center">✏️ Semana 10</td>
+		<td>👨‍💻<em>  Eduardo Bru </em></td>
+                <th>   </th>
+	</tr>
+	<tr>
+		<td align="center" >✏️ Semana 11</td>
+		<td>👨‍💻<em>  Lucas Ruiz </em></td>
+                <th>   </th>
+	</tr>
+        <tr>
+		<td align="center">✏️ Semana 12</td>
+		<td>👨‍💻<em>  Nicolás Ortiz </em></td>
+                <th>   </th>   
+	</tr>
+   
+</table>
 
-Utilizamos al metodología de trabajo **Scrum**, tenemos todas las tareas que el equipo va a realizar el en <img width="40" height="40" src="https://img.icons8.com/external-flaticons-flat-flat-icons/40/external-scrum-agile-flaticons-flat-flat-icons-7.png" alt="external-scrum-agile-flaticons-flat-flat-icons-7"/>**Backlog** (dentro de nuestro [**dashboard**](https://github.com/orgs/CodeSystem2022/projects/1160) ).
+## <img width="40" height="40" src="https://img.icons8.com/external-flaticons-flat-flat-icons/40/external-scrum-agile-flaticons-flat-flat-icons-7.png" alt="external-scrum-agile-flaticons-flat-flat-icons-7"/> Metodología de trabajo
+
+Utilizamos al metodología de trabajo **Scrum**, todas las tareas que el equipo va a realizar están el **Backlog** (dentro de nuestro [**dashboard**](https://github.com/orgs/CodeSystem2022/projects/1160) ).
 
 En dicho dashboard tenemos los estados: 
 
