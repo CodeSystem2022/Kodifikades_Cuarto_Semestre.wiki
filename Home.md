@@ -3,7 +3,11 @@
 
 ## <img width="50" height="50" src="https://github.com/CodeSystem2022/Kodifikades_Cuarto_Semestre/assets/81488933/271a2759-58fd-4778-b00e-c363a1c4b6cd" alt="boy"/> Integrantes
 
-- [Bru Melis, Miguel A.]
+- :white_check_mark: Miguel A. Bru Melis <br>
+- :white_check_mark: Eduardo Bru Melis <br>
+- :white_check_mark: Lucas Ruiz <br>
+- :white_check_mark: Juan Cruz Reche <br>
+- :white_check_mark: Nicolás Ortiz <br>
 
 ## <img width="40" height="40" src="https://img.icons8.com/fluency/40/book.png" alt="book"/> Clases
 
