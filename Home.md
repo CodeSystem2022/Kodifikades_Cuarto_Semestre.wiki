@@ -1,9 +1,9 @@
 # Bienvenidos a la wiki de **Kodifikades**!
 ![wiki](https://github.com/CodeSystem2022/Kodifikades_Cuarto_Semestre/assets/81488933/e73956b5-0718-4105-93c2-6a39f97a05c5)
 
-## <img width="40" height="40" src="https://img.icons8.com/doodle/40/boy.png" alt="boy"/> Integrantes
+## <img width="50" height="50" src="https://github.com/CodeSystem2022/Kodifikades_Cuarto_Semestre/assets/81488933/271a2759-58fd-4778-b00e-c363a1c4b6cd" alt="boy"/> Integrantes
 
-- [Bru Melis, Miguel A.](https://github.com/brumelis)    
+- [Bru Melis, Miguel A.]
 
 ## <img width="40" height="40" src="https://img.icons8.com/fluency/40/book.png" alt="book"/> Clases
 
