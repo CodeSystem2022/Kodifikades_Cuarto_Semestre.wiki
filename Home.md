@@ -122,18 +122,22 @@ El Scrum Master es un integrante del grupo, luego va rotando cada semana para qu
 
 ## <img width="40" height="40" src="https://img.icons8.com/external-flaticons-flat-flat-icons/40/external-scrum-agile-flaticons-flat-flat-icons-7.png" alt="external-scrum-agile-flaticons-flat-flat-icons-7"/> Metodología de trabajo
 
-Utilizamos al metodología de trabajo **Scrum**, todas las tareas que el equipo va a realizar están el **Backlog** (dentro de nuestro [**dashboard**](https://github.com/orgs/CodeSystem2022/projects/1160) ).
+Utilizamos la metodología de trabajo **Scrum**, todas las _issues_ (tareas) que el equipo va a realizar están la sección [**Projects**](https://github.com/CodeSystem2022/Kodifikades_Cuarto_Semestre/projects?query=is%3Aclosed)
 
-En dicho dashboard tenemos los estados: 
+Al entrar, se encontrará con un dashboard donde aparecen los diferentes estados: 
 
-- **TODO**: para las tareas del Sprint activo
+- **Product Backlog Items:** Es una lista priorizada de todas las funcionalidades deseadas del producto. Se actualiza y prioriza constantemente para reflejar los requisitos del negocio y del cliente.
 
-- **DOING**: las tareas que fuimos tomando los integrantes del grupo en el Sprint
+- **Sprint Backlog:** Es una lista de tareas específicas tomadas del Product Backlog para ser completadas durante un sprint. Es creada por el equipo al inicio de cada sprint y ayuda a realizar un seguimiento del trabajo que se va a realizar.
 
-- **CODE REVIEW**: una vez finalizada la tarea, creamos un MR(merge request), para que otro integrante del equipo denominado Scrum pueda hacer el code review y mergear a la rama **main**.
+- **Increment:** Es la versión potencialmente entregable del producto al final de cada sprint. Es un producto tangible y utilizable que se construye durante el sprint y se agrega al producto existente.  
 
-- **DONE**: las tareas finalizadas
+- **Finished:** Indica que un incremento ha sido revisado y aceptado oficialmente por el equipo. Alcanzar el estado de "Terminado" significa que el trabajo cumplió con los criterios de aceptación y está listo para ser entregado.
 
 ## <img width="40" height="40" src="https://img.icons8.com/office/40/merge-git.png" alt="merge-git"/> Ramas
 
 - Tenemos la rama principal llamada **main**
+- Cada integrante del equipo utiliza sus propias ramas.
+- La rama personal se compone del nombre del participante + número de semana actual.
+- Cuando la semana finaliza, cada integrante realiza una **pull request** a la rama principal **main**
+- Al finalizar se realiza un **merge** de todas las ramas.
