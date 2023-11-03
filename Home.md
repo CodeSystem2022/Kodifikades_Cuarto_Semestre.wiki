@@ -32,7 +32,20 @@
 
 ## <img width="40" height="40" src="https://img.icons8.com/fluency/40/book.png" alt="book"/> Clases
 
+El repositorio está ordenado según el lenguaje de programación.  
+  
+Hemos estructurado las materias en tres carpetas: **Python / JavaScript** para la asignatura de Laboratorio IV y **Java / Node** para Metodologia de Sistemas.
 
+
+       ┃━ ━📂 Python
+
+       ┃━ ━📂 JavaScript   
+    
+       ┃━ ━📂 Java
+       
+       ┃━ ━📂 Node
+
+</img><img src="https://media0.giphy.com/media/KAq5w47R9rmTuvWOWa/giphy.gif" alt="Spring" width="100" height="100"></img><img src="https://github.com/CodeSystem2022/Kodifikades_Tercer_Semestre/assets/81488933/d853a90c-62b5-4b8e-bba5-33779e416790" alt="Spring" width="100" height="100"></img><img src="https://d2gbo5uoddvg5.cloudfront.net/images/modules/technologies/dev/developpement_java_maroc.gif" alt="Spring" width="150" height="100"></img><img src="https://media2.giphy.com/media/kdFc8fubgS31b8DsVu/giphy.gif?cid=6c09b952nsimftv927c7wp77l1nf12ldkvarhx4dme3op7ou&ep=v1_internal_gif_by_id&rid=giphy.gif&ct=s" alt="Spring" width="100" height="100">
 
 ## <img width="40" height="40" src="https://img.icons8.com/external-flaticons-lineal-color-flat-icons/40/external-scrum-ux-and-ui-icons-flaticons-lineal-color-flat-icons.png" alt="external-scrum-ux-and-ui-icons-flaticons-lineal-color-flat-icons"/> Scrum
 
@@ -51,7 +64,7 @@ En dicho dashboard tenemos los estados:
 
 - **DONE**: las tareas finalizadas
 
-## <img width="40" height="40" src="https://img.icons8.com/office/40/merge-git.png" alt="merge-git"/> ¿Cómo organizamos el workflow?
+## <img width="40" height="40" src="https://img.icons8.com/office/40/merge-git.png" alt="merge-git"/> Ramas
 
 - Tenemos la rama principal llamada **main**
 
