@@ -7,14 +7,10 @@
 
 ## <img width="40" height="40" src="https://img.icons8.com/fluency/40/book.png" alt="book"/> Clases
 
-- Clase 1 - Miércoles 16 Agosto: Java -> [Aplicación Sistema Estudiantes Parte 3](https://github.com/CodeSystem2022/)
+
 
 ## <img width="40" height="40" src="https://img.icons8.com/external-flaticons-lineal-color-flat-icons/40/external-scrum-ux-and-ui-icons-flaticons-lineal-color-flat-icons.png" alt="external-scrum-ux-and-ui-icons-flaticons-lineal-color-flat-icons"/> Scrum
 
-| CLASE | SCRUM | DESARROLLADOR | FINALIZADO |
-| ----- | ------ | -------------- | ---------- |
-
----
 
 ## <img width="40" height="40" src="https://img.icons8.com/external-flaticons-flat-flat-icons/40/external-scrum-agile-flaticons-flat-flat-icons-6.png" alt="external-scrum-agile-flaticons-flat-flat-icons-6"/> Metodología de trabajo
 
