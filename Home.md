@@ -1,7 +1,7 @@
 # ¡Bienvenidos a la Wiki del grupo **Kodifikades**!
 ![wiki](https://github.com/CodeSystem2022/Kodifikades_Cuarto_Semestre/assets/81488933/e73956b5-0718-4105-93c2-6a39f97a05c5)
 
-## <img width="50" height="50" src="https://github.com/CodeSystem2022/Kodifikades_Cuarto_Semestre/assets/81488933/271a2759-58fd-4778-b00e-c363a1c4b6cd" alt="boy"/> Integrantes
+## <img width="60" height="60" src="https://github.com/CodeSystem2022/Kodifikades_Cuarto_Semestre/assets/81488933/271a2759-58fd-4778-b00e-c363a1c4b6cd" alt="boy"/> Integrantes
 
 - :white_check_mark: Miguel A. Bru Melis <br>
 - :white_check_mark: Eduardo Bru Melis <br>
@@ -9,7 +9,8 @@
 - :white_check_mark: Juan Cruz Reche <br>
 - :white_check_mark: Nicolás Ortiz <br>
 
-## 💻 Tecnologías Utilizadas
+## <img src="https://github.com/CodeSystem2022/Kodifikades_Cuarto_Semestre/assets/81488933/c669f2ce-2170-442b-b6f1-d34ab3ae599c" alt="Express" width="50" height="50"></img> Tecnologías Utilizadas
+
 
   <a href="https://www.java.com/"><img src="https://cdn.icon-icons.com/icons2/2415/PNG/512/java_original_wordmark_logo_icon_146459.png" alt="Java" width="90" height="90"></a>
   <a href="https://www.javascript.com/"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Unofficial_JavaScript_logo_2.svg/480px-Unofficial_JavaScript_logo_2.svg.png" alt="JavaScript" width="80" height="80"></a>
