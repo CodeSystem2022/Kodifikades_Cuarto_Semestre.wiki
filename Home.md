@@ -1,4 +1,4 @@
-# Bienvenidos a la wiki de **Kodifikades**!
+# ¡Bienvenidos a la Wiki del grupo **Kodifikades**!
 ![wiki](https://github.com/CodeSystem2022/Kodifikades_Cuarto_Semestre/assets/81488933/e73956b5-0718-4105-93c2-6a39f97a05c5)
 
 ## <img width="50" height="50" src="https://github.com/CodeSystem2022/Kodifikades_Cuarto_Semestre/assets/81488933/271a2759-58fd-4778-b00e-c363a1c4b6cd" alt="boy"/> Integrantes
@@ -140,4 +140,11 @@ Al entrar, se encontrará con un dashboard donde aparecen los diferentes estados
 - Cada integrante del equipo utiliza sus propias ramas.
 - La rama personal se compone del nombre del participante + número de semana actual.
 - Cuando la semana finaliza, cada integrante realiza una **pull request** a la rama principal **main**.
-- Al finalizar se realiza un **merge** de todas las ramas.
+- Al finalizar se realiza un **merge** de todas las ramas.  
+
+---
+<div align="center">
+  <a href="https://www.frsr.utn.edu.ar/">
+    <img src="https://utn.edu.ar/images/logo-utn.png" alt="Logo UTN" width="200">
+  </a>
+</div>
