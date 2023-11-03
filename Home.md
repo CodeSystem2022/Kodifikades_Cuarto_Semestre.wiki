@@ -52,8 +52,7 @@ El repositorio está ordenado según el lenguaje de programación. Hemos estruct
 ## <img width="40" height="40" src="https://img.icons8.com/external-flaticons-lineal-color-flat-icons/40/external-scrum-ux-and-ui-icons-flaticons-lineal-color-flat-icons.png" alt="external-scrum-ux-and-ui-icons-flaticons-lineal-color-flat-icons"/> Scrum Master
 
 El Scrum Master es un integrante del grupo, luego va rotando cada semana para que todos los integrantes puedan participar de este rol. En nuestro caso, hemos puesto las rotaciones del Scrum Master en el archivo README del repositorio junto con la semana correspondinte. 
-
-<table align="center">
+  <table align="center">
 	<tr>
 		<th>Número de Semana 🗓️ </th>
 		<th>Scrum Master 💻</th>
@@ -81,7 +80,7 @@ El Scrum Master es un integrante del grupo, luego va rotando cada semana para qu
 	</tr>
 <tr>
 		<td align="center">✏️ Semana 5</td>
-		<<td>👨‍💻<em>  Miguel A. Bru Melis </em></td>
+		<td>👨‍💻<em>  Miguel A. Bru Melis </em></td>
 		<th> 🟢 </th>
    	</tr>
 	<tr>
@@ -101,7 +100,7 @@ El Scrum Master es un integrante del grupo, luego va rotando cada semana para qu
 	</tr>
 <tr>
 		<td align="center">✏️ Semana 9</td>
-		<<td>👨‍💻<em>  Miguel A. Bru Melis </em></td>
+		<td>👨‍💻<em>  Miguel A. Bru Melis </em></td>
 		<th> 🟢 </th>
    	</tr>
 	<tr>
