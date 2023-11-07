@@ -29,7 +29,7 @@
   <img src="https://cdn4.iconfinder.com/data/icons/logos-and-brands/512/97_Docker_logo_logos-512.png" alt="Docker" width="90" height="90"></img>
   <img src="https://github.com/CodeSystem2022/Kodifikades_Cuarto_Semestre/assets/81488933/f15a73f4-59f3-4ecb-9145-fdf2d7a31ab6" alt="Spring" width="100" height="100"></img>
 <img src="https://github.com/CodeSystem2022/Kodifikades_Cuarto_Semestre/assets/81488933/06adea62-f675-4ccd-a102-75b235cfdecc" alt="Firebase" width="70" height="90"></img>
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Tailwind_CSS_Logo.svg/2560px-Tailwind_CSS_Logo.svg.png" alt="Tailwind" width="85" height="75"></img>
+<img src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/982280b8-af95-4d61-9c45-57a04b2a01d5" width="100" height="90"/>
 
 ## <img width="40" height="40" src="https://img.icons8.com/fluency/40/book.png" alt="book"/> Clases
 
